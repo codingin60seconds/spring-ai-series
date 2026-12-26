@@ -1,6 +1,6 @@
 # Episode 10: From local to cloud
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/C_7dVCn2Cgs <!-- video -->
 
 The same support app, now running on a cloud model: Groq's `openai/gpt-oss-20b`, through Spring AI's
 OpenAI starter (Groq offers an OpenAI-compatible API). No Java code changes, only configuration.

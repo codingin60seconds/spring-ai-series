@@ -1,6 +1,6 @@
 # Episode 8: MCP server and client
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/4bLO4iRfQAY <!-- video -->
 
 The app connects to an MCP server and gives all of its tools to the model. The server is the
 [orders MCP server](../orders-mcp-server) in this repo (made-up order data). Both use the

@@ -1,6 +1,6 @@
 # Episode 1: Your first AI endpoint
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/bPW_CKmUrbU <!-- video -->
 
 A Spring Boot app that answers questions with a local AI model through Spring AI's `ChatClient`:
 a plain endpoint, a system prompt that sets the tone, and a streaming endpoint.

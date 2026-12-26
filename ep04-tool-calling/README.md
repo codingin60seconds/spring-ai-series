@@ -1,6 +1,6 @@
 # Episode 4: Tool calling
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/yyMh2gSCrkw <!-- video -->
 
 Give the model Java methods it can call: `@Tool` methods that read the clock and set an alarm. The alarm
 tool uses **tool call confirmation** (new in Spring AI 2.1): it doesn't run until a person approves it.

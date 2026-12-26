@@ -1,6 +1,6 @@
 # Episode 6: Answers from your own documents (RAG)
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/FiUixtjJN60 <!-- video -->
 
 Retrieval augmented generation: before the model answers, the `QuestionAnswerAdvisor` finds the matching
 handbook chunks and puts them in the prompt. Compare it with the same question without RAG.

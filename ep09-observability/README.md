@@ -1,6 +1,6 @@
 # Episode 9: Observability
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/2tZ_qBfrUs4 <!-- video -->
 
 Spring AI records metrics for every model call and tool call, including token counts. With Spring Boot
 Actuator and the Prometheus registry you can see them at `/actuator/prometheus`. Same support app as

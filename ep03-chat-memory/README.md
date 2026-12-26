@@ -1,6 +1,6 @@
 # Episode 3: Conversations that remember
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/yj-LSODsx-Q <!-- video -->
 
 Models are stateless, so the app has to remember the conversation. This uses the **Session API** that is new
 in Spring AI 2.1 (`ChatMemory` is deprecated since 2.1). Sessions are stored in H2, an embedded database, so

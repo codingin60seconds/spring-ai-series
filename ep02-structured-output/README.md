@@ -1,6 +1,6 @@
 # Episode 2: AI answers as Java records
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/powFSXMfVYY <!-- video -->
 
 Instead of free text, the model's answer becomes a Java record with `.entity(...)`: a code review as a
 `CodeReview` record, and order lines pulled out of an email as a `List<OrderLine>`, with schema validation.

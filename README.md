@@ -3,19 +3,21 @@
 Code for the **Coding in 60 Seconds** Spring AI series. Every folder is a complete Spring Boot project
 for one episode, with the code exactly as it is at the end of that video. Each one runs on its own.
 
-| # | Episode | Code |
-|---|---|---|
-| 1 | Your first AI endpoint: Spring Boot + ChatClient | [ep01-first-ai-endpoint](ep01-first-ai-endpoint) |
-| 2 | Structured output: AI answers as Java records | [ep02-structured-output](ep02-structured-output) |
-| 3 | Chat memory with the new Session API | [ep03-chat-memory](ep03-chat-memory) |
-| 4 | Tool calling + tool call confirmation | [ep04-tool-calling](ep04-tool-calling) |
-| 5 | RAG part 1: embeddings and a vector store | [ep05-embeddings-vector-store](ep05-embeddings-vector-store) |
-| 6 | RAG part 2: answers from your own documents | [ep06-rag-answers](ep06-rag-answers) |
-| 7 | Advisors: logging, timing, a guardrail | [ep07-advisors](ep07-advisors) |
-| 8 | MCP server and client | [ep08-mcp](ep08-mcp) + [orders-mcp-server](orders-mcp-server) |
-| 9 | Observability: metrics for model calls, tool calls, tokens | [ep09-observability](ep09-observability) |
-| 10 | Switch to a cloud model (Groq) | [ep10-cloud-model](ep10-cloud-model) |
-| 11 | Agents: the finale | [ep11-agents](ep11-agents) |
+▶ **Watch the series on YouTube:** https://www.youtube.com/playlist?list=PLBcxN_xMbZyk
+
+| # | Episode | Code | Video |
+|---|---|---|---|
+| 1 | Your first AI endpoint: Spring Boot + ChatClient | [ep01-first-ai-endpoint](ep01-first-ai-endpoint) | [▶ watch](https://youtu.be/bPW_CKmUrbU) |
+| 2 | Structured output: AI answers as Java records | [ep02-structured-output](ep02-structured-output) | [▶ watch](https://youtu.be/powFSXMfVYY) |
+| 3 | Chat memory with the new Session API | [ep03-chat-memory](ep03-chat-memory) | [▶ watch](https://youtu.be/yj-LSODsx-Q) |
+| 4 | Tool calling + tool call confirmation | [ep04-tool-calling](ep04-tool-calling) | [▶ watch](https://youtu.be/yyMh2gSCrkw) |
+| 5 | RAG part 1: embeddings and a vector store | [ep05-embeddings-vector-store](ep05-embeddings-vector-store) | [▶ watch](https://youtu.be/GJvF_V4IrQU) |
+| 6 | RAG part 2: answers from your own documents | [ep06-rag-answers](ep06-rag-answers) | [▶ watch](https://youtu.be/FiUixtjJN60) |
+| 7 | Advisors: logging, timing, a guardrail | [ep07-advisors](ep07-advisors) | [▶ watch](https://youtu.be/S9X0LOy56v4) |
+| 8 | MCP server and client | [ep08-mcp](ep08-mcp) + [orders-mcp-server](orders-mcp-server) | [▶ watch](https://youtu.be/4bLO4iRfQAY) |
+| 9 | Observability: metrics for model calls, tool calls, tokens | [ep09-observability](ep09-observability) | [▶ watch](https://youtu.be/2tZ_qBfrUs4) |
+| 10 | Switch to a cloud model (Groq) | [ep10-cloud-model](ep10-cloud-model) | [▶ watch](https://youtu.be/C_7dVCn2Cgs) |
+| 11 | Agents: the finale | [ep11-agents](ep11-agents) | [▶ watch](https://youtu.be/rP6dKvh4lYA) |
 
 ## Versions
 

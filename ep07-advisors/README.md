@@ -1,6 +1,6 @@
 # Episode 7: Advisors
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/S9X0LOy56v4 <!-- video -->
 
 Advisors wrap every model call. This app uses three: `SafeGuardAdvisor` blocks requests with sensitive
 words, `SimpleLoggerAdvisor` logs each request and response, and a custom `TimingAdvisor` logs how long

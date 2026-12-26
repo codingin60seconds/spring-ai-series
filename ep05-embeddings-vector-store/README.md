@@ -1,6 +1,6 @@
 # Episode 5: Embeddings and a vector store
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/GJvF_V4IrQU <!-- video -->
 
 Turn text into embeddings (lists of numbers), compare two sentences by meaning, and search a small
 handbook by meaning with an in-memory vector store. This is part 1 of RAG; part 2 is [episode 6](../ep06-rag-answers).

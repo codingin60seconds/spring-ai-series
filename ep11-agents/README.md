@@ -1,6 +1,6 @@
 # Episode 11 (finale): Build an AI agent
 
-▶ **Video:** _coming soon_ <!-- video -->
+▶ **Watch the video:** https://youtu.be/rP6dKvh4lYA <!-- video -->
 
 An agent is a model plus a loop plus tools. This `ChatClient` gets remote tools (the orders MCP server)
 and a local tool (open a support ticket), and works through a task on its own: check every order, then
