@@ -1,0 +1,13 @@
+Acme Dev Team Handbook
+
+Vacation. Every developer gets 25 vacation days per year. Unused days can be carried over until the end of March.
+
+Deployments. We deploy to production on Tuesdays and Thursdays only. There are no deployments on Fridays, so nobody has to fix a broken release over the weekend.
+
+Code review. Every pull request needs two approvals before it is merged. The author never approves their own pull request.
+
+On-call. One developer is on call each week. The on-call week starts on Monday at 9 AM. On-call developers get one extra day off for each week on call.
+
+Equipment. New developers choose a laptop with a budget of 2000 euros. Laptops are replaced every three years.
+
+Learning. Each developer has a learning budget of 1000 euros per year for books, courses and conferences.
